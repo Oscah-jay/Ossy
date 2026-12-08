@@ -111,6 +111,29 @@ const studies: Record<string, { title: string; label: string; image: string; ton
   ],
   projectUrl: ''
 },
+
+'ayuuto-market': {
+  title: 'Ayuuto Market',
+  label: 'A marketplace built around everyday convenience.',
+  image: 'https://p-images.vercel.app/images/ui-ux/Hero.png',
+  tone: 'coral',
+  intro: 'A unified digital marketplace designed to bring shopping, services, and payments into one seamless experience. As part of the wider Ayuuto ecosystem, Ayuuto Market connects customers with products and service providers through an accessible, intuitive, and convenient digital platform.',
+  challenge: 'The challenge was to create a marketplace experience that could accommodate different product categories, service offerings, and customer needs without overwhelming users. The platform needed to make product discovery straightforward, simplify navigation across a diverse catalogue, and establish a consistent experience that supports customers from browsing and comparing options through to checkout. It also needed to feel connected to the broader Ayuuto ecosystem rather than operate as an isolated shopping platform.',
+  approach: 'I approached the design with a focus on clarity, discoverability, and a frictionless customer journey. The interface was structured around intuitive navigation, prominent search functionality, clear product categories, and carefully organized product listings. I explored ways to make product discovery more engaging through visual hierarchy, promotional sections, product recommendations, and practical filtering options. Particular attention was given to product detail presentation, pricing, availability, and the steps leading to checkout. The design also considered the relationship between shopping, service discovery, and Ayuuto’s wider payment ecosystem, ensuring the marketplace feels like part of one connected digital experience.',
+  outcome: 'A cohesive ecommerce marketplace experience that makes it easier for customers to discover products, explore available services, and move confidently toward purchase. The resulting design establishes a clear visual and functional foundation for Ayuuto Market, balancing the flexibility of a multi-category marketplace with a simple, approachable shopping experience.',
+  steps: [
+    'Product discovery & platform research',
+    'User journeys & information architecture',
+    'Marketplace navigation & category structure',
+    'Search, filtering & product discovery',
+    'Product listing & detail page design',
+    'Shopping cart & checkout experience',
+    'Visual system & responsive interface design',
+    'Integration with the wider Ayuuto ecosystem'
+  ],
+  projectUrl: 'https://market.ayuutto.com/'
+},
+
 'irg-realty-group': {
   title: 'IRG Realty Group',
   label: 'Shaping spaces. Building confidence.',

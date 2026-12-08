@@ -2,13 +2,13 @@
 
 import { useEffect, useState } from 'react'
 
-const projects = [
-  { id: '01', type: 'Branding', title: 'Chill n Scoop', slug: 'chill-n-scoop', description: 'A playful and refreshing brand identity for an ice cream shop, combining distinctive logo design, vibrant colors, and cohesive packaging applications to create a memorable customer experience.', tags: ['Brand Identity', 'Logo Design', 'Packaging Design'], tone: 'coral', image: 'https://p-images.vercel.app/images/projects/CnS%20Branding.png', year: '2026', category: 'branding'},
-  { id: '02', type: 'Branding', title: 'IRG Realty Group', slug: 'irg-realty-group', description: 'A refined visual identity for a real estate group, built around a distinctive logo, sophisticated color palette, and consistent brand applications that communicate trust, professionalism, and modern property investment.', tags: ['Brand Identity', 'Logo Design', 'Visual Direction'], tone: 'green', image: 'https://p-images.vercel.app/images/projects/IRG%20Branding.png', year: '2026', category: 'branding'},
-  { id: '03', type: 'UI/UX + Branding', title: 'PXL-Prints', slug: 'pxl-prints', description: 'A stylish apparel branding experience designed to make discovering, customizing, and exploring clothing and personalized merchandise simpler and more intuitive.', tags: ['UI/UX', 'Branding', 'Apparel'], tone: 'purple', image: 'https://p-images.vercel.app/images/projects/PXL-Prints@2x.png', year: '2026', category: 'graphic' },
-  { id: '04', type: 'Brand system', title: 'Pure Uxels', slug: 'pure-uxels', description: 'A creative agency platform designed to showcase branding, UI/UX, web design, and digital creative services.', tags: ['UI/UX', 'Web design', 'Branding'], tone: 'lime', image: 'https://oscah.vercel.app/Assets/pux.png', year: '2025', category: 'graphic' },
-  { id: '05', type: 'UI/UX', title: 'Mercan Autospares', slug: 'mercan-autospares', description: 'A digital experience for an automotive business, bringing together vehicle services, auto parts, and customer information.', tags: ['Web design', 'UI/UX', 'Responsive design'], tone: 'coral', image: 'https://p-images.vercel.app/images/ui-ux/mercan%20ui@2x.png', year: '2025', category: 'uiux' },
-  { id: '06', type: 'UI/UX', title: 'Agent 4', slug: 'agent-4', description: 'A social media management platform designed to simplify content planning, publishing, and performance management.', tags: ['UI/UX', 'Dashboard', 'Product design'], tone: 'blue', image: 'https://p-images.vercel.app/images/ui-ux/Component%204.png', year: '2025', category: 'uiux' },
+const projects: Project[] = [
+  { id: '01', type: 'UI/UX Design', title: 'Ayuuto Market', slug: 'ayuuto-market', description: 'A unified digital marketplace designed to connect shoppers with products, services, and seamless payment experiences. Part of the Ayuuto ecosystem, the platform brings convenience, accessibility, and a connected shopping experience into one intuitive interface.', tags: ['UI/UX Design', 'E-commerce', 'Marketplace Design', 'User Experience'], tone: 'coral', video: 'https://p-images.vercel.app/videos/Ayuuto%20Market.mp4', year: '2026', category: 'uiux', mediaType: 'video'},
+  { id: '02', type: 'Branding', title: 'Chill n Scoop', slug: 'chill-n-scoop', description: 'A playful and refreshing brand identity for an ice cream shop, combining distinctive logo design, vibrant colors, and cohesive packaging applications to create a memorable customer experience.', tags: ['Brand Identity', 'Logo Design', 'Packaging Design'], tone: 'coral', image: 'https://p-images.vercel.app/images/projects/CnS%20Branding.png', year: '2026', category: 'branding'},
+  { id: '03', type: 'Branding', title: 'IRG Realty Group', slug: 'irg-realty-group', description: 'A refined visual identity for a real estate group, built around a distinctive logo, sophisticated color palette, and consistent brand applications that communicate trust, professionalism, and modern property investment.', tags: ['Brand Identity', 'Logo Design', 'Visual Direction'], tone: 'green', image: 'https://p-images.vercel.app/images/projects/IRG%20Branding.png', year: '2026', category: 'branding'},
+  { id: '04', type: 'UI/UX + Branding', title: 'PXL-Prints', slug: 'pxl-prints', description: 'A stylish apparel branding experience designed to make discovering, customizing, and exploring clothing and personalized merchandise simpler and more intuitive.', tags: ['UI/UX', 'Branding', 'Apparel'], tone: 'purple', image: 'https://p-images.vercel.app/images/projects/PXL-Prints@2x.png', year: '2026', category: 'graphic' },
+  { id: '05', type: 'Brand system', title: 'Pure Uxels', slug: 'pure-uxels', description: 'A creative agency platform designed to showcase branding, UI/UX, web design, and digital creative services.', tags: ['UI/UX', 'Web design', 'Branding'], tone: 'lime', image: 'https://oscah.vercel.app/Assets/pux.png', year: '2025', category: 'graphic' },
+  { id: '06', type: 'UI/UX', title: 'Agent 4', slug: 'agent-4', description: 'A social media management platform designed to simplify content planning, publishing, and performance management.', tags: ['UI/UX', 'Dashboard', 'Product design'], tone: 'blue', image:('https://p-images.vercel.app/images/ui-ux/Component%204.png'), year:('2025'), category:(('uiux')) },
   { id: '07', type: 'UI/UX', title: 'Go Cart', slug: 'go-cart', description: 'A multivendor delivery platform connecting customers, vendors, and delivery operations through a unified digital experience.', tags: ['Product design', 'Dashboard', 'Web development'], tone: 'green', image: 'https://p-images.vercel.app/images/ui-ux/Go-cart.png', year: '2024', category: 'uiux' },
   { id: '08', type: 'Branding + UI/UX', title: 'Newlife Fountain Ministries', slug: 'newlife-fountain-ministries', description: 'A digital platform and visual experience created to connect the ministry with its community and support online engagement and donations.', tags: ['Branding', 'UI/UX', 'Digital experience'], tone: 'yellow', image: 'https://p-images.vercel.app/images/projects/NFM.png', year: '2023', category: 'graphic' },
   
@@ -20,13 +20,65 @@ const caseStudies = [
   { title: 'Go Cart', label: 'A multivendor marketplace built to move', copy: 'A multivendor delivery platform connecting customers, vendors, and delivery operations through a unified experience with dedicated dashboard functionality.', stats: [['10 wks', 'timeline'], ['86%', 'retention'], ['3.2x', 'faster handoff']], tone: 'green' },
 ]
 
-function ProjectVisual({ tone, number, image, title, motion = false }: { tone: string; number: string; image: string; title: string; motion?: boolean }) {
-  return <div className={`project-visual visual-${tone} ${motion ? 'visual-motion' : ''}`}>
-    <img src={image} alt={`${title} project preview`} />
-    <span className="visual-number">{number}</span>
-    {motion && <span className="play-mark">↗</span>}
-  </div>
+
+type Project = {
+  id: string;
+  type: string;
+  title: string;
+  slug: string;
+  description: string;
+  tags: string[];
+  tone: string;
+  image?: string;
+  video?: string;
+  mediaType?: 'image' | 'video';
+  year: string;
+  category: string;
+};
+
+function ProjectVisual({
+  tone,
+  number,
+  image,
+  video,
+  title,
+  motion = false
+}: {
+  tone: string;
+  number: string;
+  image?: string;
+  video?: string;
+  title: string;
+  motion?: boolean;
+}) {
+  return (
+    <div className={`project-visual visual-${tone} ${motion ? 'visual-motion' : ''}`}>
+
+      {video ? (
+        <video
+          src={video}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-label={`${title} project preview`}
+        />
+      ) : image ? (
+        <img
+          src={image}
+          alt={`${title} project preview`}
+        />
+      ) : null}
+
+      <span className="visual-number">{number}</span>
+
+      {motion && <span className="play-mark">↗</span>}
+
+    </div>
+  );
 }
+
 
 const services = [
   { id: '01', title: 'Brand identity', copy: 'Logos, color, type, and guidelines that give a business a clear voice and keep it consistent everywhere it shows up.', tags: ['Logo design', 'Visual systems', 'Guidelines'], tone: 'coral' },
@@ -108,6 +160,7 @@ export default function Page() {
             tone={project.tone}
             number={project.id}
             image={project.image}
+            video={project.video}
             title={project.title}
             motion={project.title === 'After hours'}
           />
