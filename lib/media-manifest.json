@@ -1,0 +1,201 @@
+{
+  "/Assets/11.jpg": {
+    "base": "/media/img/29b589f2614d",
+    "widths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 1080
+  },
+  "/Assets/12.png": {
+    "base": "/media/img/a55c36a995d3",
+    "widths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 1080
+  },
+  "/Assets/8.png": {
+    "base": "/media/img/38030ca6dcda",
+    "widths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 1080
+  },
+  "/Assets/AB/10.png": {
+    "base": "/media/img/01dadb386b4f",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "/Assets/AB/13.png": {
+    "base": "/media/img/f8188eaa3b35",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "/Assets/AB/2.png": {
+    "base": "/media/img/d39aacbd7d1b",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "/Assets/AB/AB logo brand guidelines.png": {
+    "base": "/media/img/7235d185f927",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  "/Assets/Agent 4/1.png": {
+    "base": "/media/img/b7b7313d3b6e",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 2978,
+    "height": 1498
+  },
+  "/Assets/Agent 4/2.png": {
+    "base": "/media/img/ec9aa389fef6",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 3322,
+    "height": 1846
+  },
+  "/Assets/Agent 4/3.png": {
+    "base": "/media/img/fa6b4b92b3dc",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 2880,
+    "height": 1968
+  },
+  "/Assets/Agent 4/4.png": {
+    "base": "/media/img/18ac3a5550c2",
+    "widths": [
+      480,
+      960,
+      1536
+    ],
+    "width": 1536,
+    "height": 976
+  },
+  "/Assets/Go cart/1.png": {
+    "base": "/media/img/12097675bc38",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 4206,
+    "height": 3540
+  },
+  "/Assets/Go cart/2.png": {
+    "base": "/media/img/4bda327811cd",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 5184,
+    "height": 3438
+  },
+  "/Assets/Go cart/3.png": {
+    "base": "/media/img/f6addcdad95f",
+    "widths": [
+      480,
+      960,
+      1127
+    ],
+    "width": 1127,
+    "height": 689
+  },
+  "/Assets/Go cart/4.png": {
+    "base": "/media/img/c4bbcd846c78",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 4347,
+    "height": 2265
+  },
+  "/Assets/Mercan/car.png": {
+    "base": "/media/img/ce5a88579366",
+    "widths": [
+      480,
+      780
+    ],
+    "width": 780,
+    "height": 689
+  },
+  "/Assets/Mercan/Checkout.png": {
+    "base": "/media/img/95ee6ddee1b8",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 5184,
+    "height": 3129
+  },
+  "/Assets/Mercan/Component 15.png": {
+    "base": "/media/img/9af1140294fb",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 5184,
+    "height": 3144
+  },
+  "/Assets/Mercan/Component 16.png": {
+    "base": "/media/img/a5532853862b",
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "width": 3390,
+    "height": 1972
+  },
+  "/Assets/pux.jpg": {
+    "base": "/media/img/7f9ce2723615",
+    "widths": [
+      480,
+      960,
+      1080
+    ],
+    "width": 1080,
+    "height": 1080
+  }
+}
