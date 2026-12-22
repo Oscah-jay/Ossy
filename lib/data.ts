@@ -222,6 +222,7 @@ export const studies: Record<string, Study> = {
 }
 
 export const designs: Design[] = [
+  {title: 'Ayuuto Limited', type: 'Brand identity', year: '2026', category: 'identity', image: 'https://images-kb76.netlify.app/images/projects/Ayuuto%20mockup.png', size: 'tall', slug: 'ayuuto'},
   { title: 'Chill n Scoop', type: 'Brand identity', year: '2026', category: 'identity', image: 'https://images-kb76.netlify.app/images/projects/CnS%20Branding.png', size: 'tall', slug: 'chill-n-scoop' },
   { title: 'IRG Realty Group', type: 'Brand identity', year: '2026', category: 'identity', image: 'https://images-kb76.netlify.app/images/projects/IRG%20Branding.png', size: 'tall', slug: 'irg-realty-group' },
   { title: 'Designer', type: 'Print Design', year: '2026', category: 'editorial', image: 'https://images-kb76.netlify.app/images/projects/O.png', size: 'tall' },
